@@ -44,12 +44,4 @@ As a pure client-side application, **no server setup, database configuration, or
 
 ---
 
-## 🧪 Testing Manifest Matrix
 
-| Test Case ID | Target Feature | Vector / Action | Expected System Reaction | Result |
-| :--- | :--- | :--- | :--- | :--- |
-| TC-001 | Initialization | Launch application | Dashboard renders in `dashboard-empty` state with explicit "No dataset parsed yet" placeholder panel. | Pass |
-| TC-002 | Format Guard | Drop a `.png` file | Intercepts action inside file handlers, blocks parsing loops, and displays an explicit format notification popup. | Pass |
-| TC-003 | Math Profiling | Ingest Iris Demo CSV | Populates table rows automatically; calculates precise median, standard deviations, and quartile variables instantly. | Pass |
-| TC-004 | Canvas Logic | Switch to Scatter | Clears older frames instantly; maps data array rows accurately to canvas pixel coordinate vectors with axis scales. | Pass |
-| TC-005 | Filter Mutation | Apply condition (`< 3.0`) | Re-evaluates array collections instantly; updates metrics rows and table cells; renders custom chart distributions. | Pass |
