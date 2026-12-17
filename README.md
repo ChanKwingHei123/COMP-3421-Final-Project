@@ -77,9 +77,8 @@ Record the browser, operating system, and actual test results in the project rep
 
 ## 🤖 AI Use Declaration
 
-I selected the **AI Vibe Coding Route**. AI tools used: **[insert the tool or tools used]**. They assisted with **[describe the parts of the application code that were generated or modified]**. I reviewed and tested the submitted work and take responsibility for its contents.
+I selected the **AI Vibe Coding Route**. AI tools used: **ChatGPT was used to help organise and draft report text and a video outline**. They assisted with **ChatGPT helped modify parts of the HTML, CSS, and JavaScript for DataCanvas**. I reviewed and tested the submitted work and take responsibility for its contents.
 
-AI was also used to help prepare project documentation where applicable. This declaration should be edited to match the assistance actually used and the course’s reporting requirements.
 
 ---
 
