@@ -2,7 +2,7 @@
 ### COMP3421 Web Application Design and Development — Final Project
 **Author:** Chan Kwing Hei (Student ID: 25128829D)  
 **Course Route:** AI Vibe coding route<br>
-**Deployment Link:** [https://github.io](https://github.io) (Example)
+**Deployment Link:** [https://github.io](https://github.io) 
 
 ---
 
